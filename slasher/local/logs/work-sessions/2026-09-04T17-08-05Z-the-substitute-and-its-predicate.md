@@ -2,7 +2,7 @@
 
 The session began with housekeeping the previous one had left — a journal entry that git was silently ignoring, stale comments in a machine-level configuration file, and a gemspec declaring the wrong license. It became the two increments that finish what the first feature deferred: a specialized substitute for the HTTP client, and the consonant predicate that occupies it. It ended with the pending work item the reference implementation plan has been asking for since it was written.
 
-**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, the implementation records in `waytide/local/implementations/`, and the loop records in `waytide/local/logs/loops/`. This narrative points at them.
+**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, the progression records in `waytide/local/progressions/`, and the loop records in `waytide/local/logs/loops/`. This narrative points at them.
 
 ## 1. A journal entry git was ignoring
 
@@ -66,7 +66,7 @@ The sections above were written at 09:54 and the session continued. What follows
 
 **A second journal entry.** *I worked with Pablo and Ethan on the HTTP client's substitute.* The title alone, its body and summary both dropped as duplicates of it. The `.gitignore` negation added earlier caught it, which is the first time that fix was exercised on an entry it was not written for.
 
-**The reconciliation list.** The engineer asked what remained to be reconciled, and the four items were written into this record as the section above. Three implementation records, three loop records, and two work session records were examined and left alone, all being historical.
+**The reconciliation list.** The engineer asked what remained to be reconciled, and the four items were written into this record as the section above. Three progression records, three loop records, and two work session records were examined and left alone, all being historical.
 
 **The work-is-definitive rule.** Item 3 of that list said the plan's second and third statements were overtaken by what was built. The engineer answered that when the work diverges from the plan, it is the work that is definitive, and the plan should not necessarily need to be updated to reflect the work as if the plan was perfectly prescient. That is now this project's third local rule.
 
@@ -108,7 +108,7 @@ Four things were outstanding when this record was written, and each is a live ar
 3. **The plan's second and third statements are overtaken by what was built.** The second describes an HTTP client and an Upload object that uses it, which now exist. The third says the later demos are the more relevant ones, and demos 10 through 13 have been used where 14 through 17 have not been reached. An idea is amended by dated addition rather than rewritten.
 4. **The Useful Objects aspiration's `useful-objects-website` resolution.** Dated 2026-08-04, it states the companion project does not exist yet and is created once this project has more clarity. Whether that still holds is not readable from this repository.
 
-**Nothing else is outstanding.** The three implementation records, the three loop records, and the two work session records cite renamed files and describe deferred decisions since settled. All eight are historical records — concluded feature records and running records — and are left as written.
+**Nothing else is outstanding.** The three progression records, the three loop records, and the two work session records cite renamed files and describe deferred decisions since settled. All eight are historical records — concluded feature records and running records — and are left as written.
 
 ## A closing note
 

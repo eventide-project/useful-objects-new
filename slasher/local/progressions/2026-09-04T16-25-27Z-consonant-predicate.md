@@ -4,7 +4,7 @@
 
 - **State:** Completed
 - **Upstream branch:** master
-- **Implementation branch:** feature/consonant-predicate
+- **Progression branch:** feature/consonant-predicate
 - **Base:** 62baab0e0159f7e3180344f1693ea4f656bcf377
 - **Working location:** branch only
 - **Tags:** [feature]

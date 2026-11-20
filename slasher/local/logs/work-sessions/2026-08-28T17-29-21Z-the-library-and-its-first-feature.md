@@ -2,7 +2,7 @@
 
 The session began with the README — moving in-progress work onto a branch, and emptying master's copy down to a single general point about useful objects. It became something larger: the repository was given the structure of an Eventide Ruby library called `upload`, and then the first feature of the reference implementation was designed through the five hinges, concluded, and merged. It ended with the two records the work had not yet produced — a backfilled loop record, and this one.
 
-**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, and the implementation records in `waytide/local/implementations/`. This narrative points at them and preserves the reasoning behind each fork.
+**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, and the progression records in `waytide/local/progressions/`. This narrative points at them and preserves the reasoning behind each fork.
 
 ## 1. The README work is moved to a branch
 
