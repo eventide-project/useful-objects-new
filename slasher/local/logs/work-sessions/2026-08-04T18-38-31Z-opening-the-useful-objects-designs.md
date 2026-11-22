@@ -1,4 +1,4 @@
-# Work Session — Opening the Useful Objects Designs (Tue Aug 4 2026 11:38)
+# Work Session — Opening the Useful Objects Designs
 
 ## Opening summary
 
@@ -197,4 +197,4 @@ record is to be kept.
 
 ---
 
-Authored by Scott Bellware on Tue Aug 4 2026 at 11:38:31 AM PT
+Authored by Scott Bellware on Tue Aug 4 2026 at 11:38:31 PT

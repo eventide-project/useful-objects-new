@@ -1,4 +1,4 @@
-# Work Session — The Substitute and Its Predicate (Fri Sep 4 2026 10:08)
+# Work Session — The Substitute and Its Predicate
 
 The session began with housekeeping the previous one had left — a journal entry that git was silently ignoring, stale comments in a machine-level configuration file, and a gemspec declaring the wrong license. It became the two increments that finish what the first feature deferred: a specialized substitute for the HTTP client, and the consonant predicate that occupies it. It ended with the pending work item the reference implementation plan has been asking for since it was written.
 
@@ -116,4 +116,4 @@ The unattended increment took one instruction and produced a working predicate. 
 
 ---
 
-Authored by Scott Bellware on Fri Sep 4 2026 at 10:08:05 AM PT
+Authored by Scott Bellware on Fri Sep 4 2026 at 10:08:05 PT

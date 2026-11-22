@@ -286,24 +286,24 @@ Open, and to be settled as the work reaches them:
 
 ---
 
-Authored by Scott Bellware on Tue Aug 4 2026 at 11:09:17 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:11:50 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:17:16 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:21:08 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:23:43 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:26:52 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:30:41 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:32:33 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 11:36:23 AM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 10:20:28 PM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 10:40:08 PM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 10:42:34 PM PT
-Changed by Scott Bellware on Tue Aug 4 2026 at 10:44:47 PM PT
-Changed by Scott Bellware on Wed Aug 5 2026 at 12:32:03 AM PT
-Changed by Scott Bellware on Mon Aug 17 2026 at 9:57:58 AM PT
-Changed by Scott Bellware on Mon Aug 17 2026 at 10:07:43 AM PT
-Changed by Scott Bellware on Mon Aug 17 2026 at 10:17:27 AM PT
-Changed by Scott Bellware on Mon Aug 17 2026 at 10:01:26 PM PT
-Changed by Scott Bellware on Mon Aug 17 2026 at 11:52:07 PM PT
-Changed by Scott Bellware on Fri Nov 13 2026 at 10:54:22 AM PT
-Changed by Scott Bellware on Fri Nov 13 2026 at 11:04:18 AM PT
+Authored by Scott Bellware on Tue Aug 4 2026 at 11:09:17 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:11:50 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:17:16 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:21:08 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:23:43 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:26:52 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:30:41 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:32:33 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 11:36:23 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 22:20:28 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 22:40:08 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 22:42:34 PT
+Changed by Scott Bellware on Tue Aug 4 2026 at 22:44:47 PT
+Changed by Scott Bellware on Wed Aug 5 2026 at 00:32:03 PT
+Changed by Scott Bellware on Mon Aug 17 2026 at 09:57:58 PT
+Changed by Scott Bellware on Mon Aug 17 2026 at 10:07:43 PT
+Changed by Scott Bellware on Mon Aug 17 2026 at 10:17:27 PT
+Changed by Scott Bellware on Mon Aug 17 2026 at 22:01:26 PT
+Changed by Scott Bellware on Mon Aug 17 2026 at 23:52:07 PT
+Changed by Scott Bellware on Fri Nov 13 2026 at 10:54:22 PT
+Changed by Scott Bellware on Fri Nov 13 2026 at 11:04:18 PT

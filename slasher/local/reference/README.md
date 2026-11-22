@@ -25,4 +25,4 @@ had, prefixed by the repository it came from, so a reader can find the original.
 
 ---
 
-Authored by Scott Bellware on Mon Aug 17 2026 at 10:10:10 AM PT
+Authored by Scott Bellware on Mon Aug 17 2026 at 10:10:10 PT

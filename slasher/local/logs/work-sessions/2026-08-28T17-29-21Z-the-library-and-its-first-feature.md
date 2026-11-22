@@ -1,4 +1,4 @@
-# Work Session — The Library and Its First Feature (Fri Aug 28 2026 10:29)
+# Work Session — The Library and Its First Feature
 
 The session began with the README — moving in-progress work onto a branch, and emptying master's copy down to a single general point about useful objects. It became something larger: the repository was given the structure of an Eventide Ruby library called `upload`, and then the first feature of the reference implementation was designed through the five hinges, concluded, and merged. It ended with the two records the work had not yet produced — a backfilled loop record, and this one.
 
@@ -90,4 +90,4 @@ The session's most useful moments were the ones where the agent was wrong and th
 
 ---
 
-Authored by Scott Bellware on Fri Aug 28 2026 at 10:29:21 AM PT
+Authored by Scott Bellware on Fri Aug 28 2026 at 10:29:21 PT

@@ -57,4 +57,4 @@ This note distills the four earlier notes — Useful Objects, Legacy Characteris
 
 ---
 
-Authored by Scott Bellware on Fri Nov 13 2026 at 11:12:11 AM PT
+Authored by Scott Bellware on Fri Nov 13 2026 at 11:12:11 PT
