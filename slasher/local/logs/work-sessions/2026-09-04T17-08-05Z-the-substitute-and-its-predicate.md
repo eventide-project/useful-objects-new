@@ -2,7 +2,7 @@
 
 The session began with housekeeping the previous one had left — a journal entry that git was silently ignoring, stale comments in a machine-level configuration file, and a gemspec declaring the wrong license. It became the two increments that finish what the first feature deferred: a specialized substitute for the HTTP client, and the consonant predicate that occupies it. It ended with the pending work item the reference implementation plan has been asking for since it was written.
 
-**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, the progression records in `waytide/local/progressions/`, and the loop records in `waytide/local/logs/loops/`. This narrative points at them.
+**This is the communicable record — the guided tour.** It is not the source of truth. The durable records are the binding rules in `waytide/system/` and `waytide/local/rules/`, the project's ideas in `waytide/local/ideas/`, the decision log in `waytide/local/logs/log/`, the progression records in `waytide/local/implementations/`, and the loop records in `waytide/local/logs/loops/`. This narrative points at them.
 
 ## 1. A journal entry git was ignoring
 

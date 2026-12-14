@@ -4,7 +4,7 @@
 
 - **State:** Completed
 - **Upstream branch:** master
-- **Progression branch:** feature/specialized-substitute
+- **Implementation branch:** feature/specialized-substitute
 - **Base:** 7ea5f42e26499ce075ddc2662eb084f79f388448
 - **Working location:** branch only
 - **Tags:** [feature]
